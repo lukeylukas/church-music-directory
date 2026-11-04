@@ -297,7 +297,9 @@ namespace ChurchMusicDirectory
             {
                 if (dataGridViewServicePlanner.CurrentCell.ColumnIndex == (int)SERVICE_RECORD_ATTRIBUTE.musicKey)
                 {
-                    dataGridViewServicePlanner.EditingControl.Text = dataGridViewServicePlanner.EditingControl.Text.Replace("b", "♭");
+                    /* Leave the first character but replace the flats in the rest */
+                    dataGridViewServicePlanner.EditingControl.Text = dataGridViewServicePlanner.EditingControl.Text[0]
+                                                                     + dataGridViewServicePlanner.EditingControl.Text[1..].Replace("b", "♭");
                 }
                 tempComboBoxValue = dataGridViewServicePlanner.EditingControl.Text;
             }
