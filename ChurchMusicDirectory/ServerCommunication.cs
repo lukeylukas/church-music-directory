@@ -5,7 +5,7 @@ namespace ChurchMusicDirectory
 {
     internal class ServerCommunication
     {
-        const string serverIpAddress = "localhost";
+        const string serverIpAddress = "127.0.0.1";
         const int serverPort = 1433;
         const string catalog = "ProvidenceSongs";
 
